@@ -1,0 +1,10 @@
+{
+  "name": "Auth",
+  "uuid": "7d57adc5-3a92-49eb-8c1f-9878867a42ea",
+  "creator": {
+    "version": "3.8.7"
+  },
+  "dependencies": {
+    "firebase": "^9.22.1"
+  }
+}
